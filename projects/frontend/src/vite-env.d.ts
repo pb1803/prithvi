@@ -19,6 +19,7 @@ interface ImportMetaEnv {
   readonly VITE_KMD_WALLET: string
   readonly VITE_PINATA_JWT?: string
   readonly VITE_PINATA_GATEWAY?: string
+  readonly VITE_ALGOSPHERE_APP_ID: string
 }
 
 interface ImportMeta {
